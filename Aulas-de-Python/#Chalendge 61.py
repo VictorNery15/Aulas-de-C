@@ -4,7 +4,7 @@ d = int(input("Enter the Common Diference: "))
 c = 0
 print()
 while c != 10:
-    print(i," --> ",end="")
+    print(i,"--> ",end="")
     c += 1
     i += d
 print("END\n")

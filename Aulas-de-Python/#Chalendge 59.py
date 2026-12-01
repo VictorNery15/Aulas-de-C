@@ -15,7 +15,7 @@ while opcao != 5:
     opcao = int(input("Qual é sua opção: "))
     print('=-'*20)
     if opcao == 1:
-            print(f'{n1} + {n2} = {n1+n1}.')
+            print(f'{n1} + {n2} = {n1+n2}.')
     elif opcao == 2:
             print(f'{n1} x {n2} = {n1*n2}.')
     elif opcao == 3:
@@ -25,7 +25,7 @@ while opcao != 5:
                 print(f"{n1} é maior que {n2}.")
     elif opcao == 4:
             print('Infome os novos números:')
-            n1 = int(input('Primeiro valor:'))
+            n1 = int(input('Primeiro valor: '))
             n2 = int(input('Segundo valor: '))
     elif opcao == 5:
         print("Encerrando o programa.")
