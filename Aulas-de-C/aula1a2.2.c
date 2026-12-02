@@ -5,7 +5,6 @@ int main()
     int idade = 0;
     int ano = 2000;
     float peso = 0.0;
-    
 
     printf("\nDigite uma idade: ");
     scanf("%d", &idade);
@@ -19,5 +18,4 @@ int main()
     printf("\nIdade informada: %d.\n", idade);
     printf("Ano informado: %d.\n", ano);
     printf("Peso informado: %.2f.\n\n", peso);
-
 }
